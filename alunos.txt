@@ -1,6 +1,6 @@
 
 	=== Projeto Integrador grupo 3 ===
-	Alunos envolvidos: Gabriela Gomes, Igor Cruz , Isabelli Tim, Rodrigo Almeida, Stefany, Yslla Gonçalves  
+	Alunos envolvidos: Gabriela Gomes, Igor Cruz , Isabelli Tim, Luiz Carlos, Rodrigo Almeida, Stefany, Yslla Gonçalves  
 	
 	=== Figma ===
 
